@@ -1,0 +1,100 @@
+vector_index:
+  file_range: 0001-0003
+  total_vectors: 3
+  scope: California - U.S. domestic biological-weapons testing vectors per PBS American Experience, 'Secret
+    Testing in the United States' (secondary source; primary records pending)
+  last_updated: '2026-12-22'
+  updated_by: build_state_bw_vectors.py
+  integrity_note: All entries RESEARCH_QUEUE / PENDING_PRIMARY_SOURCE. No sha256 hashes, archive IDs,
+    or VERIFIED claims are asserted until primary artifacts are captured and hashed. Counts are computed,
+    never hard-coded.
+  vectors:
+  - vector_id: CA-VEC-0001
+    vector_name: San Francisco Bay Serratia marcescens dispersal test
+    historical_date: 1950-09
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Domestic BW dispersal test (open-air)
+    description: In September 1950 U.S. operatives released clouds containing supposedly harmless Serratia
+      marcescens bacteria from Navy ships off the San Francisco coast. The San Francisco experiments showed
+      exposure among almost all of the city's 800,000 residents; the article notes that had the release
+      been anthrax or another virulent pathogen, casualties would have been immense.
+    victim_class: Approximately 800,000 San Francisco residents (population exposure)
+    source_basis:
+    - type: SECONDARY_SOURCE
+      title: PBS American Experience - "Secret Testing in the United States"
+      url: https://www.pbs.org/wgbh/americanexperience/features/weapon-secret-testing/
+      accessed: '2026-12-22'
+      note: Secondary narrative source; primary records pending.
+    research_leads:
+    - Locate Army Chemical Corps / Special Operations Division test records for September 1950 San Francisco
+      release at NARA.
+    - Identify post-test medical surveillance or public-health records for San Francisco residents, 1950-1951.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate NARA / DoD / Army Chemical Corps records. No archive, box, or folder identifiers asserted
+        until a primary artifact is captured and hashed.
+    corroborating_sources: []
+    linked_vectors: []
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: CA-VEC-0002
+    vector_name: Edward Nevin - alleged test-linked death (nosocomial infection)
+    historical_date: 1950-1951 (death approx. six months after the September 1950 test)
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Named victim / alleged test-linked death
+    description: Edward Nevin, an elderly man, died of a nosocomial infection approximately six months
+      after the September 1950 San Francisco Serratia marcescens tests. His relatives later argued that
+      the supposedly harmless bacteria used in the test had in fact caused his death.
+    victim_class: Edward Nevin (named decedent)
+    source_basis:
+    - type: SECONDARY_SOURCE
+      title: PBS American Experience - "Secret Testing in the United States"
+      url: https://www.pbs.org/wgbh/americanexperience/features/weapon-secret-testing/
+      accessed: '2026-12-22'
+      note: Secondary narrative source; primary records pending.
+    research_leads:
+    - Identify hospital and treating records for Edward Nevin, San Francisco area, 1950-1951 (privacy-considered;
+      estate access path required).
+    - Correlate cause-of-death documentation with the September 1950 exposure window.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate NARA / DoD / Army Chemical Corps records. No archive, box, or folder identifiers asserted
+        until a primary artifact is captured and hashed.
+    corroborating_sources: []
+    linked_vectors:
+    - CA-VEC-0001
+    - CA-VEC-0003
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: CA-VEC-0003
+    vector_name: Nevin relatives v. United States (filed 1981) - causation failure in domestic BW-test
+      litigation
+    historical_date: '1981'
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Litigation / causation precedent
+    description: Relatives of Edward Nevin sued the United States government in 1981, arguing that the
+      supposedly harmless Serratia marcescens bacteria used in the San Francisco tests had caused his
+      death. The courts ruled against them; the main reason was that the plaintiffs could not prove that
+      the bacteria used in the test were the same as those that killed Mr. Nevin.
+    victim_class: 'Estate of Edward Nevin (plaintiffs: relatives)'
+    source_basis:
+    - type: SECONDARY_SOURCE
+      title: PBS American Experience - "Secret Testing in the United States"
+      url: https://www.pbs.org/wgbh/americanexperience/features/weapon-secret-testing/
+      accessed: '2026-12-22'
+      note: Secondary narrative source; primary records pending.
+    research_leads:
+    - Identify case name, court, docket, and disposition via CourtListener / Federal Record search for
+      1981-1983 actions against the United States concerning the 1950 San Francisco bacterial tests.
+    - Collect the government's strain-identity defense and any expert declarations; assess FTCA / sovereign-immunity
+      and causation posture for future claimants.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate NARA / DoD / Army Chemical Corps records. No archive, box, or folder identifiers asserted
+        until a primary artifact is captured and hashed.
+    corroborating_sources: []
+    linked_vectors:
+    - CA-VEC-0001
+    - CA-VEC-0002
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
