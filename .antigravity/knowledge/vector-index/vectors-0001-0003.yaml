@@ -67,8 +67,8 @@ vector_index:
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: CA-VEC-0003
-    vector_name: Nevin relatives v. United States (filed 1981) - causation failure in domestic BW-test
-      litigation
+    vector_name: Nevin relatives lawsuit against the U.S. government (filed 1981) - causation failure
+      in domestic BW-test litigation
     historical_date: '1981'
     era: Cold War Domestic BW Testing Era (1949-1969)
     category: Litigation / causation precedent
@@ -76,7 +76,7 @@ vector_index:
       supposedly harmless Serratia marcescens bacteria used in the San Francisco tests had caused his
       death. The courts ruled against them; the main reason was that the plaintiffs could not prove that
       the bacteria used in the test were the same as those that killed Mr. Nevin.
-    victim_class: 'Estate of Edward Nevin (plaintiffs: relatives)'
+    victim_class: Relatives of Edward Nevin (plaintiffs)
     source_basis:
     - type: SECONDARY_SOURCE
       title: PBS American Experience - "Secret Testing in the United States"

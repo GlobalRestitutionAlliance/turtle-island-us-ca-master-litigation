@@ -7,6 +7,8 @@ vector_index:
   updated_by: ingest_report_leads.py
   integrity_note: All entries RESEARCH_QUEUE / PENDING_PRIMARY_SOURCE. Sources are search-excerpt derived
     (full text not captured); no hashes, archive IDs, dockets, or captions asserted.
+  linked_vector_repos:
+    VA-VEC-0002: US_VA
   vectors:
   - vector_id: CA-VEC-0004
     vector_name: Operation Sea-Spray - eight-day September 1950 Bay Area dispersal campaign (detail)
@@ -22,8 +24,7 @@ vector_index:
       communities. The military had no medical monitoring plan in place for the experiment.'
     victim_class: Bay Area residents including East Bay communities (population exposure)
     source_basis:
-    - &id001
-      type: SECONDARY_SOURCE
+    - type: SECONDARY_SOURCE
       title: KQED - 'The True Story of the Military's Secret 1950 San Francisco Biological Weapons Test'
         (Katherine Monahan, 2025-11-06)
       url: https://www.kqed.org/news/12062909/the-true-story-of-the-militarys-secret-1950-san-francisco-biological-weapons-test
@@ -39,16 +40,6 @@ vector_index:
       access_method: SEARCH_EXCERPT
       status: PUBLIC_WEB_UNVERIFIED
       note: Full text not captured; excerpt-derived.
-    - &id002
-      type: SECONDARY_SOURCE
-      title: 'Clinical Microbiology Reviews - ''Serratia Infections: from Military Experiments to Current
-        Practice'' (Steven D. Mahlen, ASM, 2011-10, doi:10.1128/cmr.00017-11)'
-      url: https://journals.asm.org/doi/10.1128/cmr.00017-11
-      accessed: '2026-12-22'
-      access_method: SEARCH_EXCERPT
-      status: PUBLIC_WEB_UNVERIFIED
-      note: Full text not captured; excerpt cites Farmer et al., Wheat et al. 1951, and 1977 hearing records
-        - primary citations to be located via the review's reference list.
     research_leads:
     - Confirm the operation name 'Sea-Spray' and the eight-day duration in primary Army Chemical Corps
       / Navy test records.
@@ -84,8 +75,23 @@ vector_index:
     victim_class: Stanford Hospital patients (11 infections per KQED excerpt; cluster per Wheat et al.
       1951 as excerpted by ASM review)
     source_basis:
-    - *id001
-    - *id002
+    - type: SECONDARY_SOURCE
+      title: KQED - 'The True Story of the Military's Secret 1950 San Francisco Biological Weapons Test'
+        (Katherine Monahan, 2025-11-06)
+      url: https://www.kqed.org/news/12062909/the-true-story-of-the-militarys-secret-1950-san-francisco-biological-weapons-test
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; claims below are excerpt-derived.
+    - type: SECONDARY_SOURCE
+      title: 'Clinical Microbiology Reviews - ''Serratia Infections: from Military Experiments to Current
+        Practice'' (Steven D. Mahlen, ASM, 2011-10, doi:10.1128/cmr.00017-11)'
+      url: https://journals.asm.org/doi/10.1128/cmr.00017-11
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; excerpt cites Farmer et al., Wheat et al. 1951, and 1977 hearing records
+        - primary citations to be located via the review's reference list.
     research_leads:
     - Identify the full Wheat et al. 1951 citation via the ASM review reference list and obtain the paper.
     - Locate Stanford Hospital patient records and the published outbreak report, 1950-1951 (estate/privacy
@@ -118,8 +124,23 @@ vector_index:
       to be resolved from the docket.'
     victim_class: Family/estate of Edward Nevin (plaintiff capacity per docket, TBC)
     source_basis:
-    - *id001
-    - *id002
+    - type: SECONDARY_SOURCE
+      title: KQED - 'The True Story of the Military's Secret 1950 San Francisco Biological Weapons Test'
+        (Katherine Monahan, 2025-11-06)
+      url: https://www.kqed.org/news/12062909/the-true-story-of-the-militarys-secret-1950-san-francisco-biological-weapons-test
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; claims below are excerpt-derived.
+    - type: SECONDARY_SOURCE
+      title: 'Clinical Microbiology Reviews - ''Serratia Infections: from Military Experiments to Current
+        Practice'' (Steven D. Mahlen, ASM, 2011-10, doi:10.1128/cmr.00017-11)'
+      url: https://journals.asm.org/doi/10.1128/cmr.00017-11
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; excerpt cites Farmer et al., Wheat et al. 1951, and 1977 hearing records
+        - primary citations to be located via the review's reference list.
     research_leads:
     - 'Identify case caption(s), courts, dockets, and dispositions via CourtListener: district court and
       9th Circuit actions c. 1981-1985 against the United States concerning the 1950 San Francisco bacterial
@@ -153,7 +174,15 @@ vector_index:
       was not an important cause of U.S. morbidity and mortality. Full authorship/journal details of the
       Farmer paper are not in the excerpt and must be located before any citation is asserted.'
     source_basis:
-    - *id002
+    - type: SECONDARY_SOURCE
+      title: 'Clinical Microbiology Reviews - ''Serratia Infections: from Military Experiments to Current
+        Practice'' (Steven D. Mahlen, ASM, 2011-10, doi:10.1128/cmr.00017-11)'
+      url: https://journals.asm.org/doi/10.1128/cmr.00017-11
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; excerpt cites Farmer et al., Wheat et al. 1951, and 1977 hearing records
+        - primary citations to be located via the review's reference list.
     research_leads:
     - Identify the full Farmer et al. citation via the ASM review reference list; obtain the paper and
       verify every strain-typing figure above against the primary text.
@@ -183,7 +212,15 @@ vector_index:
       same tests and in other tests at other sites.
     victim_class: Military facility personnel (non-public-domain exposure)
     source_basis:
-    - *id002
+    - type: SECONDARY_SOURCE
+      title: 'Clinical Microbiology Reviews - ''Serratia Infections: from Military Experiments to Current
+        Practice'' (Steven D. Mahlen, ASM, 2011-10, doi:10.1128/cmr.00017-11)'
+      url: https://journals.asm.org/doi/10.1128/cmr.00017-11
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; excerpt cites Farmer et al., Wheat et al. 1951, and 1977 hearing records
+        - primary citations to be located via the review's reference list.
     research_leads:
     - Locate the 1977 hearing record containing the full list of non-public-domain Serratia tests to pin
       the Edwards AFB entry and any co-tested agents.
@@ -193,6 +230,7 @@ vector_index:
         box, folder, docket, or citation identifiers asserted until a primary artifact is captured and
         hashed.
     corroborating_sources: []
-    linked_vectors: []
+    linked_vectors:
+    - VA-VEC-0002
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
