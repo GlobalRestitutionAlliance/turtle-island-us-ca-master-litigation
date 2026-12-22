@@ -28,11 +28,25 @@ holdings) are located, captured, and hashed. No archive identifiers, docket
 numbers, or citations have been fabricated.
 
 
-## Vectors in this repository (3)
+## Vectors in this repository (8 state-specific)
 
 - `CA-VEC-0001` (1950-09) San Francisco Bay Serratia marcescens dispersal test
 - `CA-VEC-0002` (1950-1951 (death approx. six months after the September 1950 test)) Edward Nevin - alleged test-linked death (nosocomial infection)
 - `CA-VEC-0003` (1981) Nevin relatives v. United States (filed 1981) - causation failure in domestic BW-test litigation
+
+### Additive report-derived leads (2026-12-22, second commit)
+
+- `CA-VEC-0004` (1950-09 (eight days per KQED excerpt)) Operation Sea-Spray - eight-day September 1950 Bay Area dispersal campaign (detail)
+- `CA-VEC-0005` (1950-1951) Stanford Hospital Serratia marcescens infection cluster after Operation Sea-Spray
+- `CA-VEC-0006` (1981 and after (appellate dates TBC)) Nevin litigation - appellate chain, immunity defense, and expert strain-match argument
+- `CA-VEC-0007` (1977 (study span 1950-1977)) Farmer/CDC 1977 strain-typing investigation of the test Serratia marcescens isolate
+- `CA-VEC-0008` (1968-10-16) Edwards AFB, California - Serratia test of 16 October 1968 (last of the documented non-public-domain series)
+
+### Program-context leads (tagged PROGRAM_CONTEXT, not state-specific)
+
+- `PROG-CTX-0001` (1977-03) Army report publicized March 1977: 239 open-air BW tests between WWII and 1969
+- `PROG-CTX-0002` (1977-03-08 / 1977-05-23) Congressional hearings of 8 March and 23 May 1977: public-domain vs non-public-domain Serratia test ranges
+- `PROG-CTX-0003` (1945-10-02) 2 October 1945 Camp Detrick human-exposure experiment (Captain Tom Paine)
 
 ## Guardrails
 

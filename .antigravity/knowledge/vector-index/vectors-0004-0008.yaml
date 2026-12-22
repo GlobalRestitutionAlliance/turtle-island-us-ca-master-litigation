@@ -1,0 +1,198 @@
+vector_index:
+  file_range: 0004-0008
+  total_vectors: 5
+  scope: CA - additive report-derived research leads (KQED / NYT-1977 / ASM / Borden Ch.19), ingested
+    2026-12-22; existing entries untouched
+  last_updated: '2026-12-22'
+  updated_by: ingest_report_leads.py
+  integrity_note: All entries RESEARCH_QUEUE / PENDING_PRIMARY_SOURCE. Sources are search-excerpt derived
+    (full text not captured); no hashes, archive IDs, dockets, or captions asserted.
+  vectors:
+  - vector_id: CA-VEC-0004
+    vector_name: Operation Sea-Spray - eight-day September 1950 Bay Area dispersal campaign (detail)
+    historical_date: 1950-09 (eight days per KQED excerpt)
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Domestic BW dispersal test (open-air) - campaign detail
+    description: 'Per the KQED excerpt, the September 1950 San Francisco test - known as Operation Sea-Spray
+      - ran for eight days, spraying biological aerosol from a Navy ship offshore. The military chose
+      Bacillus globigii and Serratia marcescens (Borden Institute Ch.19 adds fluorescent particles): B.
+      globigii for its spore-forming capabilities and similarity to Bacillus anthracis; S. marcescens
+      because its red pigment made it readily identifiable. Monitors at 43 sampling stations around the
+      Bay Area held up cones to collect the aerosol; it traveled as far as 23 miles, reaching East Bay
+      communities. The military had no medical monitoring plan in place for the experiment.'
+    victim_class: Bay Area residents including East Bay communities (population exposure)
+    source_basis:
+    - &id001
+      type: SECONDARY_SOURCE
+      title: KQED - 'The True Story of the Military's Secret 1950 San Francisco Biological Weapons Test'
+        (Katherine Monahan, 2025-11-06)
+      url: https://www.kqed.org/news/12062909/the-true-story-of-the-militarys-secret-1950-san-francisco-biological-weapons-test
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; claims below are excerpt-derived.
+    - type: SECONDARY_SOURCE
+      title: Borden Institute - 'Medical Aspects of Chemical and Biological Warfare', Ch.19 'The U.S.
+        Biological Warfare and Biological Defense Programs' (Franz, Parrott, Takafuji)
+      url: https://medcoe.army.mil/pfw-images/borden/chembio/Ch19.pdf
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; excerpt-derived.
+    - &id002
+      type: SECONDARY_SOURCE
+      title: 'Clinical Microbiology Reviews - ''Serratia Infections: from Military Experiments to Current
+        Practice'' (Steven D. Mahlen, ASM, 2011-10, doi:10.1128/cmr.00017-11)'
+      url: https://journals.asm.org/doi/10.1128/cmr.00017-11
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; excerpt cites Farmer et al., Wheat et al. 1951, and 1977 hearing records
+        - primary citations to be located via the review's reference list.
+    research_leads:
+    - Confirm the operation name 'Sea-Spray' and the eight-day duration in primary Army Chemical Corps
+      / Navy test records.
+    - Locate the 43-station sampling data and dispersal modeling for September 1950.
+    - Locate the test plan documents showing the absence of a medical monitoring plan.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate primary records (NARA / DoD / hearing transcripts / journal articles). No archive,
+        box, folder, docket, or citation identifiers asserted until a primary artifact is captured and
+        hashed.
+    corroborating_sources: []
+    linked_vectors:
+    - CA-VEC-0001
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: CA-VEC-0005
+    vector_name: Stanford Hospital Serratia marcescens infection cluster after Operation Sea-Spray
+    historical_date: 1950-1951
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Clinical cluster / alleged test-linked infections
+    description: 'Per the KQED excerpt, winds carried the aerosol directly over Stanford hospital (then
+      still in San Francisco); eleven patients developed Serratia marcescens infections, and Stanford
+      doctors - who had never seen an outbreak - published an academic paper about it. Per the ASM review
+      excerpt (citing Wheat et al. 1951): the paper described a cluster of probable S. marcescens urinary-tract
+      infections at Stanford; the institution had not previously isolated S. marcescens. One patient -
+      who about a month before the tests had acute urinary retention while dealing with arteriosclerotic
+      heart disease, received a catheter, and a month later underwent prostate surgery - developed a urinary
+      infection from which a red-pigmented Gram-negative rod was isolated, later recovered also from blood
+      cultures; he died on hospital day 21 of endocarditis. Around September-October 1950 four other red-pigmented
+      Gram-negative isolates were recovered from different patient urine cultures, and six more from November
+      1950 to February 1951. The strains isolated at Stanford were not archived and were never compared
+      to the strain used in the testing.'
+    victim_class: Stanford Hospital patients (11 infections per KQED excerpt; cluster per Wheat et al.
+      1951 as excerpted by ASM review)
+    source_basis:
+    - *id001
+    - *id002
+    research_leads:
+    - Identify the full Wheat et al. 1951 citation via the ASM review reference list and obtain the paper.
+    - Locate Stanford Hospital patient records and the published outbreak report, 1950-1951 (estate/privacy
+      access paths as required).
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate primary records (NARA / DoD / hearing transcripts / journal articles). No archive,
+        box, folder, docket, or citation identifiers asserted until a primary artifact is captured and
+        hashed.
+    corroborating_sources: []
+    linked_vectors:
+    - CA-VEC-0001
+    - CA-VEC-0002
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: CA-VEC-0006
+    vector_name: Nevin litigation - appellate chain, immunity defense, and expert strain-match argument
+    historical_date: 1981 and after (appellate dates TBC)
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Litigation / appellate history
+    description: 'Per the KQED excerpt, after the Nevins lost their case they appealed and lost again
+      at the 9th Circuit, and appealed again to the U.S. Supreme Court, which declined to hear it. The
+      military maintained that the test was safe and the death was a coincidence; its lawyers argued that
+      the government had legal immunity from being sued by a citizen for a high-level planning decision.
+      On the family''s side, Dr. Matthew Meselson (Harvard emeritus molecular biologist/geneticist) and
+      other scientists argued that the Serratia found in Edward Nevin''s blood was likely the same Serratia
+      the military had sprayed over the city, and that the military should have considered the potential
+      for the test to cause disease. Note: the PBS article describes the plaintiffs as ''relatives'' while
+      the ASM review excerpt describes the 1981 plaintiff as the decedent''s grandson - plaintiff capacity
+      to be resolved from the docket.'
+    victim_class: Family/estate of Edward Nevin (plaintiff capacity per docket, TBC)
+    source_basis:
+    - *id001
+    - *id002
+    research_leads:
+    - 'Identify case caption(s), courts, dockets, and dispositions via CourtListener: district court and
+      9th Circuit actions c. 1981-1985 against the United States concerning the 1950 San Francisco bacterial
+      tests; obtain opinion PDFs.'
+    - Identify the government's immunity rationale (FTCA / discretionary-function posture) from the opinions.
+    - Locate Meselson and co-counsel expert declarations if preserved in the record.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate primary records (NARA / DoD / hearing transcripts / journal articles). No archive,
+        box, folder, docket, or citation identifiers asserted until a primary artifact is captured and
+        hashed.
+    corroborating_sources: []
+    linked_vectors:
+    - CA-VEC-0003
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: CA-VEC-0007
+    vector_name: Farmer/CDC 1977 strain-typing investigation of the test Serratia marcescens isolate
+    historical_date: 1977 (study span 1950-1977)
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Scientific evidence / strain-identity investigation
+    description: 'Per the ASM review excerpt (citing Farmer and others): in response to press concerns
+      and a paper by Severn, Farmer and colleagues investigated S. marcescens strains collected at the
+      CDC from 1950 through the paper''s 1977 publication. CDC obtained from Fort Detrick the isolate
+      prepared for use in the vulnerability tests and found it had the same characteristics (S. marcescens
+      8 UK, biotype A6, serotype O8:H3, phage type 678) as isolates preserved from 1957 and 1969 - the
+      test isolate was stable. Of over 2,000 cultures biotyped, only 20 were biotype A6 (a rare biotype);
+      there were 7 U.S. biotype-A6 isolates, but only one that was serotype O8:H3; CDC serotyped over
+      3,000 isolates and found only 7 O8:H3. By 1977 there were more than 100 U.S. Serratia outbreaks,
+      none with the same strain characteristics as the test isolate; the authors concluded the test strain
+      was not an important cause of U.S. morbidity and mortality. Full authorship/journal details of the
+      Farmer paper are not in the excerpt and must be located before any citation is asserted.'
+    source_basis:
+    - *id002
+    research_leads:
+    - Identify the full Farmer et al. citation via the ASM review reference list; obtain the paper and
+      verify every strain-typing figure above against the primary text.
+    - Cross-check CDC archive holdings for the 1957/1969 preserved isolates and the Fort Detrick test
+      isolate.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate primary records (NARA / DoD / hearing transcripts / journal articles). No archive,
+        box, folder, docket, or citation identifiers asserted until a primary artifact is captured and
+        hashed.
+    corroborating_sources: []
+    linked_vectors:
+    - CA-VEC-0003
+    - CA-VEC-0005
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: CA-VEC-0008
+    vector_name: Edwards AFB, California - Serratia test of 16 October 1968 (last of the documented non-public-domain
+      series)
+    historical_date: '1968-10-16'
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Military-facility vulnerability test (non-public-domain)
+    description: Per the ASM review excerpt (citing 1977 hearing records), S. marcescens was tested against
+      non-public-domain sites (government and military facilities) at least 29 times, from December 1950
+      at Naval Amphibious Base, Little Creek, Virginia, to 16 October 1968 at Edwards Air Force Base,
+      California. Other agents, such as B. globigii and Aspergillus fumigatus, were used in many of the
+      same tests and in other tests at other sites.
+    victim_class: Military facility personnel (non-public-domain exposure)
+    source_basis:
+    - *id002
+    research_leads:
+    - Locate the 1977 hearing record containing the full list of non-public-domain Serratia tests to pin
+      the Edwards AFB entry and any co-tested agents.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate primary records (NARA / DoD / hearing transcripts / journal articles). No archive,
+        box, folder, docket, or citation identifiers asserted until a primary artifact is captured and
+        hashed.
+    corroborating_sources: []
+    linked_vectors: []
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
